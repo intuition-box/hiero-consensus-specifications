@@ -10,11 +10,15 @@ sidebar_position: 25
 
 ### Version: 1.1
 
+Previous versions: [v1.0](./hcs-25/v1.0.md). This version is additive — a scoring
+configuration that defines no composition graph is evaluated exactly as in v1.0.
+
 ### Table of Contents
 
 - [Authors](#authors)
   - [Primary Author](#primary-author)
   - [Additional Authors](#additional-authors)
+  - [Contributors](#contributors)
 - [Abstract](#abstract)
 - [Motivation](#motivation)
 - [Interpretation Guidance (Informative)](#interpretation-guidance-informative)
@@ -77,6 +81,15 @@ sidebar_position: 25
 
 - Tony Camero [https://github.com/tonycamero](https://github.com/tonycamero)
 - Adethya Srinivasan [https://github.com/AdetsGithub](https://github.com/AdetsGithub)
+
+### Contributors
+
+Review and discussion of the v1.1 composition graph:
+
+- Zet [https://github.com/jeremie-olivier](https://github.com/jeremie-olivier)
+- Daniel [https://github.com/daniel0x53](https://github.com/daniel0x53)
+- JK [https://github.com/TKCollective](https://github.com/TKCollective)
+- VeraAnchor [https://github.com/VeraAnchor](https://github.com/VeraAnchor)
 
 ## Abstract
 
@@ -1298,7 +1311,7 @@ Next: Optionally expand the signal catalog with more ecosystem-specific signal s
 
 | Version | Date      | Description |
 | ------- | --------- | ----------- |
-| 1.1     | (pending) | Added the OPTIONAL [Composition Graph](#composition-graph-optional): operator catalog, acyclic graph model, availability and status propagation, deterministic evaluation order, and a normative requirement that a one-node `weightedMean` composition graph reproduce the existing composite. Added the OPTIONAL [Score Explanation](#score-explanation-optional). Added Test Vectors 3–5. Updated the Architecture Overview and Composite-score-at-a-glance diagrams to show composition graph as an optional path beside the default weighted mean. Additive only: a configuration that defines no composition graph is evaluated exactly as in 1.0, and support for both sections is OPTIONAL. |
+| 1.1     | (pending) | Added the OPTIONAL [Composition Graph](#composition-graph-optional): operator catalog, acyclic graph model, availability and status propagation, deterministic evaluation order, and a normative requirement that a one-node `weightedMean` composition graph reproduce the existing composite. Added the OPTIONAL [Score Explanation](#score-explanation-optional). Added Test Vectors 3–5. Updated the Architecture Overview and Composite-score-at-a-glance diagrams to show composition graph as an optional path beside the default weighted mean. Additive only: a configuration that defines no composition graph is evaluated exactly as in 1.0, and support for both sections is OPTIONAL. Archived the v1.0 document at [`hcs-25/v1.0.md`](./hcs-25/v1.0.md) per HCS-4 § Repository Conventions. |
 | 1.0     | —         | Initial draft. |
 
 Review feedback incorporated before merge: the `floor` operator was renamed `cap` (it
